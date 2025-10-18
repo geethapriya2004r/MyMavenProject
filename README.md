@@ -47,8 +47,6 @@ mvn package
 Run the JAR file:
 java -jar target/MyMavenProject-1.0-SNAPSHOT.jar
 You should see the output:
-
-Copy code
 5 + 3 = 8
 
 🧠 Purpose
